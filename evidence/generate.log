@@ -1,0 +1,20 @@
+00:00.078  system.path  D:\awkn-lab\clawhunt\gt\23854\scripts\23854_gt.py:40: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+EVAL verts 2280 polys 1710
+BBOX x[-0.45,18.45] y[-1.49,6.15] z[-0.15,29.40]
+SAVED D:/awkn-lab/clawhunt/gt/23854\out\GT-23854-parametric-facade.blend
+== step 2/2 render key shots
+D:\awkn-lab\clawhunt\gt\23854\scripts\23854_scene.py:41: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+D:\awkn-lab\clawhunt\gt\23854\scripts\23854_scene.py:52: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+SHOT 01_overview_default_8f_6b True
+SHOT 02_detail_bay_closeup True
+SHOT 03_param_variant_14f_9b True
+SCENE_SAVED D:/awkn-lab/clawhunt/gt/23854\out\GT-23854-parametric-facade.blend
+== output self-check
+GT-23854-parametric-facade.blend                                         119108 bytes
+01_overview_default_8f_6b.png                                           2157439 bytes
+02_detail_bay_closeup.png                                               2111736 bytes
+03_param_variant_14f_9b.png                                             2271796 bytes
+GENERATE_OK exit=0

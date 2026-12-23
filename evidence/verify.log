@@ -1,0 +1,13 @@
+00:00.141  system.path      | WARNING Could not generate a temp file name for 'C:\Users\10919\AppData\Local\Temp\blender_a15048'
+00:00.141  system.path      | WARNING Could not generate a temp session subdirectory, falling back to 'C:\Users\10919\AppData\Local\Temp\'
+00:00.797  blend            | Read blend: "D:\awkn-lab\clawhunt\gt\23854\out\GT-23854-parametric-facade.blend"
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+CHECK 01_main_object_present         PASS object=Parametric_Facade
+CHECK 02_gn_modifier_unapplied       PASS modifier=FacadeGenerator nodes=164
+CHECK 03_seven_params_present        PASS params=['Balcony', 'Bay Width', 'Bays', 'Floor Height', 'Floors', 'Mullion Depth', 'Window Ratio']
+CHECK 04_four_materials              PASS materials=['Concrete_Facade', 'Glass_Curtain', 'Ground_Concrete', 'Interior_Dark', 'Metal_Mullion']
+CHECK 05_no_external_textures        PASS images=1 all_packed=True
+CHECK 06_geometry_realized           PASS evaluated_polys=1710
+CHECK 07_grounded_z0                 PASS z_min=-0.150 z_max=29.400
+CHECK 08_param_drives_geometry       PASS polys 1710 -> 2934 (Floors 8->14)
+VERIFY_SUMMARY pass=8 fail=0
